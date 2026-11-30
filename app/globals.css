@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { background: #ffffff; color: #0f172a; font-family: Inter, system-ui, sans-serif; }
+h1, h2, h3, .font-display { font-family: 'Archivo', 'Inter', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.01em; }
+
+/* Electric-blue gradient text + buttons (bolt theme) */
+.grad-text { background: linear-gradient(90deg, #38bdf8, #2563eb 55%, #1d4ed8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.grad-btn { background: linear-gradient(90deg, #2563eb, #1d4ed8); color: #fff; }
+.grad-btn:hover { filter: brightness(1.12); }
+.grad-btn-blue { background: linear-gradient(90deg, #38bdf8, #2563eb); color: #fff; }
+
+@layer components {
+  /* Primary Buy button — electric blue, square-ish sporty corners */
+  .btn-buy { background: linear-gradient(90deg, #2563eb, #1d4ed8); color: #fff; border-radius: 0.75rem; box-shadow: 0 10px 24px -8px rgba(37, 99, 235, 0.55); transition: filter 0.15s ease, transform 0.15s ease; }
+  .btn-buy:hover { filter: brightness(1.12); transform: translateY(-1px); }
+}
+
+.card { background: #ffffff; border: 1px solid rgba(15,23,42,.1); box-shadow: 0 2px 8px rgba(6,18,46,.06); border-radius: 1.25rem; }
+
+/* animated background particles (electric blue light) */
+@keyframes floatUp { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .7; } 100% { transform: translateY(-110vh); opacity: 0; } }
+.particle { position: absolute; bottom: -10px; border-radius: 9999px; background: radial-gradient(circle, #38bdf8, transparent 70%); animation: floatUp linear infinite; pointer-events: none; }
+@keyframes kenburns { 0% { transform: scale(1); } 100% { transform: scale(1.08); } }
+.kenburns { animation: kenburns 24s ease-in-out infinite alternate; }
+@keyframes pulseGlow { 0%,100% { box-shadow: 0 0 0 0 rgba(37,99,235,.35); } 50% { box-shadow: 0 0 32px 6px rgba(37,99,235,.28); } }
+.pulse-glow { animation: pulseGlow 3s ease-in-out infinite; }
+
+/* bolt divider */
+.bolt-divider { display: block; width: 100%; height: 48px; color: #2563eb; }
+
+.article-body h2 { font-size: 1.6rem; margin: 2rem 0 .75rem; color: #0f172a; }
+.article-body h3 { font-size: 1.25rem; margin: 1.5rem 0 .5rem; color: #1d4ed8; }
+.article-body p { margin: .75rem 0; line-height: 1.75; color: #1e293b; }
+.article-body ul { list-style: disc; padding-left: 1.4rem; margin: .75rem 0; line-height: 1.7; color: #1e293b; }
+.article-body table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; display: block; overflow-x: auto; }
+.article-body th, .article-body td { border: 1px solid rgba(15,23,42,.12); padding: .55rem .7rem; text-align: left; }
+.article-body th { background: #eff6ff; color: #1e40af; }
+@media (prefers-reduced-motion: reduce) {
+  .particle, .kenburns, .pulse-glow { animation: none !important; }
+}

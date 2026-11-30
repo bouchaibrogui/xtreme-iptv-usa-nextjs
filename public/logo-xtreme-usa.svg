@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 56" width="380" height="56" role="img" aria-label="Xtreme IPTV USA logo">
+  <defs>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="48" height="48" rx="12" fill="#0a1a3a"/>
+  <path d="M30 6 L11 29 h11 L20 48 L43 22 h-11 L30 6 Z" fill="url(#bolt)" stroke="#ffa51f" stroke-width="2" stroke-linejoin="round"/>
+  <text x="60" y="26" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#0a1a3a">XTREME</text>
+  <text x="60" y="46" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4" fill="#2563eb">IPTV USA</text>
+</svg>
